@@ -1,0 +1,60 @@
+name: Render and publish
+
+on:
+  push:
+    paths: ["content/queue/*.json"]
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Content file to (re)render, e.g. content/queue/2026-12-08.json"
+        required: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core
+      - run: pip install -r requirements.txt
+      - name: Find new content files
+        id: files
+        run: |
+          if [ -n "${{ inputs.file }}" ]; then
+            echo "list=${{ inputs.file }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "list=$(git diff --name-only --diff-filter=A ${{ github.event.before }} ${{ github.sha }} -- 'content/queue/*.json' | xargs)" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.files.outputs.list != ''
+        run: python make_video.py ${{ steps.files.outputs.list }}
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      - if: steps.files.outputs.list != ''
+        uses: actions/upload-artifact@v4
+        with: { name: videos, path: out/, retention-days: 7 }
+    outputs:
+      list: ${{ steps.files.outputs.list }}
+
+  publish:
+    needs: render
+    if: needs.render.outputs.list != ''
+    runs-on: ubuntu-latest
+    environment: publish   # add yourself as a required reviewer here to approve each video first
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { name: videos, path: out/ }
+      - run: python publish.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}

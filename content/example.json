@@ -1,0 +1,16 @@
+{
+  "topic": "Best time to see snow in Manali",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "मनाली में बर्फ़ देखनी है? तो ये गलती मत करना!", "query": "snow mountains himalaya" },
+    { "text": "दिसंबर के आखिर से फ़रवरी तक सोलंग वैली और अटल टनल के पास पक्की बर्फ़ मिलती है।", "query": "snowy valley road" },
+    { "text": "सुबह आठ बजे से पहले निकलो, वरना ट्रैफ़िक में घंटों फँस जाओगे।", "query": "mountain road traffic snow" },
+    { "text": "और रात को रुकना हो तो ओल्ड मनाली के पास हमारा होटल है — लिंक बायो में।", "clip": "hotel-exterior.mp4" }
+  ],
+  "youtube": {
+    "title": "Manali mein snow kab milegi? ❄️ #Shorts",
+    "description": "Best time to see snow in Manali, Solang Valley and Atal Tunnel.\n\n#manali #himachal #snow #shorts",
+    "tags": ["manali", "manali snow", "solang valley", "atal tunnel", "himachal"]
+  },
+  "caption": "Manali mein snow dekhni hai? ❄️ Save this before your trip!\n\n#manali #himachalpradesh #manalidiaries #snowfall #solangvalley #travelindia"
+}
