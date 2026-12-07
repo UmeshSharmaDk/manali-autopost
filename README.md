@@ -3,7 +3,7 @@
 Every day a scheduled Claude task researches a Manali/Himachal topic, writes a Hindi script and pushes
 `content/queue/YYYY-MM-DD.json`. That push starts a GitHub Action which:
 
-1. **Renders** a 1080×1920 short: free Microsoft neural voice (edge-tts), your own clips or free Pexels
+1. **Renders** a 1080×1920 short: free Microsoft neural voice (edge-tts), your own clips or free Pixabay
    stock footage, burned-in Hindi subtitles and optional background music (FFmpeg).
 2. **Publishes** it to YouTube Shorts, Facebook Reels and Instagram Reels through their official free APIs.
 
@@ -26,9 +26,10 @@ Create a new GitHub repo (e.g. `manali-autopost`) and push these files.
 **Public is recommended:** on GitHub's free plan the "approve before posting" step (step 6) only works on
 public repos. Your keys live in GitHub Secrets and are never visible, even in a public repo.
 
-### 2. Pexels key (stock footage)
-Sign up at pexels.com → **Image & Video API** → copy the key.
-Repo → **Settings → Secrets and variables → Actions → New repository secret**: `PEXELS_API_KEY`.
+### 2. Pixabay key (stock footage)
+Sign up at pixabay.com (free) → open pixabay.com/api/docs/ while logged in → your key is shown under
+**Parameters → key**. Repo → **Settings → Secrets and variables → Actions → New repository secret**:
+`PIXABAY_API_KEY`. (A `PEXELS_API_KEY` also works if you have one; Pixabay is used when both are set.)
 
 ### 3. First test (no posting yet)
 Copy `content/example.json` to `content/queue/test-1.json`, then commit and push.

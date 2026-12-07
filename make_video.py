@@ -43,6 +43,25 @@ def tts(text, voice, mp3):
     return asyncio.run(_tts(text, voice, mp3))
 
 
+def stock_clip(query, dest):
+    return pixabay_clip(query, dest) if os.environ.get("PIXABAY_API_KEY") else pexels_clip(query, dest)
+
+
+def pixabay_clip(query, dest):
+    r = requests.get("https://pixabay.com/api/videos/", timeout=30, params={
+        "key": os.environ["PIXABAY_API_KEY"], "q": query, "per_page": 10, "safesearch": "true"})
+    r.raise_for_status()
+    hits = r.json()["hits"]
+    if not hits:
+        raise RuntimeError(f"No Pixabay result for '{query}'")
+    v = random.choice(hits[:5])["videos"]
+    url = next(v[s]["url"] for s in ("large", "medium", "small") if v.get(s, {}).get("url"))
+    with requests.get(url, stream=True, timeout=120) as res, open(dest, "wb") as f:
+        res.raise_for_status()
+        shutil.copyfileobj(res.raw, f)
+    return dest
+
+
 def pexels_clip(query, dest):
     r = requests.get("https://api.pexels.com/videos/search",
                      params={"query": query, "orientation": "portrait", "per_page": 10},
@@ -98,7 +117,7 @@ def render(json_path):
         mp3 = work / f"a{i}.mp3"
         all_words += [(s + t0, e + t0, w) for s, e, w in tts(sc["text"], voice, mp3)]
         d = duration(mp3) + 0.25  # small breath between scenes
-        src = OWN_CLIPS / sc["clip"] if sc.get("clip") else pexels_clip(sc["query"], work / f"src{i}.mp4")
+        src = OWN_CLIPS / sc["clip"] if sc.get("clip") else stock_clip(sc["query"], work / f"src{i}.mp4")
         clip = work / f"v{i}.mp4"
         ff("-stream_loop", "-1", "-i", str(src), "-t", f"{d:.3f}", "-an",
            "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1",

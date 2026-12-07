@@ -18,8 +18,8 @@ family who own a hotel in Manali. Audience: Indian tourists planning a trip to M
 4. Promote the hotel in at most one video in four, softly, in the last scene only.
 5. For each scene, either:
    - `"clip": "<file>"` using one of the files in `assets/clips/` (our own footage; prefer it when it fits), or
-   - `"query": "<2–4 English words>"` to search Pexels stock video. Use generic scenery words
-     (e.g. "snow mountains", "pine forest", "river valley"), not place names; Pexels has little India footage.
+   - `"query": "<2–4 English words>"` to search free stock video (Pixabay). Use generic scenery words
+     (e.g. "snow mountains", "pine forest", "river valley"), not place names; stock sites have little India footage.
 6. Write the YouTube title (under 70 characters, ending with #Shorts), description and tags, and one caption
    for Instagram/Facebook with 5–8 hashtags.
 7. Save it as `content/queue/YYYY-MM-DD.json` (today's date, IST) in exactly the format of

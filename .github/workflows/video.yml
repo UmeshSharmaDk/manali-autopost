@@ -30,6 +30,7 @@ jobs:
       - if: steps.files.outputs.list != ''
         run: python make_video.py ${{ steps.files.outputs.list }}
         env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
       - if: steps.files.outputs.list != ''
         uses: actions/upload-artifact@v4
