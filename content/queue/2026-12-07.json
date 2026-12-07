@@ -1,0 +1,18 @@
+{
+  "topic": "Manali snow update 7 Dec and forecast for 9-12 Dec",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "मनाली में बर्फ़ गिरी या नहीं? ताज़ा अपडेट सुन लो!", "query": "snow mountains" },
+    { "text": "पिछले चौबीस घंटों में मनाली के पास कोठी में दस सेंटीमीटर बर्फ़ गिरी, और कीलोंग में पाँच सेंटीमीटर।", "query": "snowy mountain road" },
+    { "text": "मनाली शहर में बारिश हुई, इसलिए ठंड काफ़ी बढ़ गई है।", "query": "rain mist mountains" },
+    { "text": "सात और आठ दिसंबर को मौसम साफ़ रहेगा — घूमने के लिए बढ़िया दिन।", "query": "blue sky snow peaks" },
+    { "text": "और नौ से बारह दिसंबर के बीच बर्फ़ और बारिश का अगला दौर आ सकता है।", "query": "snowfall pine forest" },
+    { "text": "बर्फ़ देखने आ रहे हो? गरम कमरे और पहाड़ों का नज़ारा — Outhills Manali, लिंक बायो में।", "query": "cozy mountain hotel room" }
+  ],
+  "youtube": {
+    "title": "Manali Snow Update ❄️ 9–12 Dec ko phir barf? #Shorts",
+    "description": "Latest Manali weather: fresh snow at Kothi (10 cm) and Keylong (5 cm), clear on 7–8 Dec, next snow spell expected 9–12 Dec (IMD Shimla).\n\nStay at Outhills Manali: https://outhillsmanali.com/request.html\n\n#manali #manalisnowfall #himachal #shorts",
+    "tags": ["manali", "manali snow", "manali weather", "manali snowfall today", "himachal weather", "solang valley"]
+  },
+  "caption": "Manali snow update ❄️ Kothi mein 10 cm fresh snow, 7–8 Dec clear weather, aur 9–12 Dec next snow spell expected! Trip plan kar rahe ho? Save karo 📌\nStay with us 👉 Outhills Manali (link in bio)\n\n#manali #manalisnowfall #himachalpradesh #solangvalley #snowfall #manaliweather #travelindia"
+}
