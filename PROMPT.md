@@ -22,9 +22,9 @@ family who own a hotel in Manali. Audience: Indian tourists planning a trip to M
      (e.g. "snow mountains", "pine forest", "river valley"), not place names; Pexels has little India footage.
 6. Write the YouTube title (under 70 characters, ending with #Shorts), description and tags, and one caption
    for Instagram/Facebook with 5–8 hashtags.
-7. Save it as `content/queue/YYYY-MM-DD.json` (tomorrow's date, IST) in exactly the format of
+7. Save it as `content/queue/YYYY-MM-DD.json` (today's date, IST) in exactly the format of
    `content/example.json`, commit with the message `content: <topic>` and push to the main branch.
-   The push starts the GitHub Action that makes and posts the video.
+   The push starts the GitHub Action that makes and posts the video. Do not add co-author lines or mention any AI tool in commits.
 
 ## Rules
 - Never invent facts, prices or road status. If unsure, leave it out.
