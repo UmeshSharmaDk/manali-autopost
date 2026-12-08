@@ -1,0 +1,17 @@
+{
+  "topic": "Black ice warning: driving to Atal Tunnel and Solang in snow",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "अटल टनल जा रहे हो? पहले ये ब्लैक आइस वाली बात सुन लो!", "query": "icy mountain road" },
+    { "text": "चार दिसंबर की रात भारी बर्फ़ और ब्लैक आइस से अटल टनल और सोलंग नाला के बीच दो सौ से ज़्यादा गाड़ियाँ फँस गईं।", "query": "cars stuck snow" },
+    { "text": "पुलिस ने रात भर में एक-एक गाड़ी निकाली। धुंधी के पास सड़क सबसे ज़्यादा फिसलन वाली थी।", "query": "snowy road night" },
+    { "text": "पाँच दिसंबर को मढ़ी से आगे सिर्फ़ फ़ोर-बाय-फ़ोर गाड़ियों को जाने दिया गया, और टनल में एक तरफ़ा ट्रैफ़िक चला।", "query": "snow chains tyre" },
+    { "text": "हमारी सलाह: सुबह जल्दी निकलो, अँधेरा होने से पहले लौट आओ, और निकलने से पहले मौसम और पुलिस का रोड अपडेट ज़रूर देखो।", "query": "sunrise snow mountains" }
+  ],
+  "youtube": {
+    "title": "Atal Tunnel black ice alert ⚠️ 200+ gaadiyan phansi #Shorts",
+    "description": "On the night of 4 Dec, heavy snow and black ice trapped 200+ vehicles between Atal Tunnel and Solang Nala; Manali Police guided them out overnight. On 5 Dec only 4x4 vehicles were allowed beyond Marhi and Atal Tunnel had one-way traffic (PTI). Start early, return before dark, and check weather and police road updates before you drive.\n\n#manali #ataltunnel #solangvalley #himachal #shorts",
+    "tags": ["manali", "atal tunnel", "atal tunnel road status", "solang valley", "black ice", "manali snow driving", "himachal travel"]
+  },
+  "caption": "Atal Tunnel ja rahe ho? ⚠️ 4 Dec ki raat black ice se 200+ gaadiyan phansi thi. Subah jaldi niklo, andhere se pehle lauto, aur police road update zaroor check karo. Save karo 📌\n\n#manali #ataltunnel #solangvalley #himachalpradesh #manalisnowfall #roadsafety #travelindia"
+}
