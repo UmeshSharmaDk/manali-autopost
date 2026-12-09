@@ -1,0 +1,17 @@
+{
+  "topic": "Orange alert for heavy snow on 10-11 Dec: how to plan your Manali trip",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "कल से मनाली आ रहे हो? तो ये ऑरेंज अलर्ट वाली खबर पहले सुन लो!", "query": "heavy snowfall mountains" },
+    { "text": "मौसम विभाग ने दस और ग्यारह दिसंबर को कुल्लू की ऊँची पहाड़ियों और लाहौल-स्पीति में भारी बर्फ़ का ऑरेंज अलर्ट दिया है।", "query": "snow storm valley" },
+    { "text": "ठंड भी बढ़ रही है — मनाली में इस सीज़न पहली बार पारा ज़ीरो से नीचे गया, और कीलोंग में माइनस दस डिग्री से नीचे।", "query": "frozen pine forest" },
+    { "text": "बर्फ़ में अटल टनल और सोलंग की सड़कें कभी भी बंद हो सकती हैं, इसलिए हर सुबह पुलिस का रोड अपडेट देखकर ही निकलना।", "query": "snowy mountain road" },
+    { "text": "गरम कपड़े, दस्ताने और गाड़ी में पूरा तेल रखो, और लाहौल में फँसो तो एक-शून्य-सात-सात पर कॉल करो।", "query": "warm winter clothes snow" }
+  ],
+  "youtube": {
+    "title": "Manali Orange Alert: 10-11 Dec heavy snow ❄️ #Shorts",
+    "description": "IMD orange alert for heavy snowfall in the higher reaches of Kullu and Lahaul-Spiti on 10-11 December. Manali saw its first sub-zero night of the season. Check road status before going to Atal Tunnel or Solang, carry warm clothes, and call 1077 (Lahaul-Spiti emergency) if stuck.\n\n#manali #himachal #snowfall #ataltunnel #shorts",
+    "tags": ["manali", "manali snowfall", "manali weather", "orange alert himachal", "atal tunnel", "lahaul spiti", "solang valley", "himachal snow"]
+  },
+  "caption": "Manali trip on 10-11 Dec? ❄️ IMD orange alert for heavy snow in upper Kullu & Lahaul-Spiti. Check road updates every morning and pack warm!\n\n#manali #himachalpradesh #manalisnowfall #snowfall #ataltunnel #lahaulspiti #travelindia"
+}
