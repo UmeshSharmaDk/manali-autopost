@@ -1,0 +1,18 @@
+{
+  "topic": "What to pack for Manali in snow: winter packing checklist",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "बर्फ़ के मौसम में मनाली आ रहे हो? बैग पैक करने से पहले ये लिस्ट देख लो!", "query": "snow mountains winter" },
+    { "text": "एक मोटी जैकेट से ज़्यादा काम आती हैं तीन परतें — थर्मल, ऊनी स्वेटर और ऊपर हवा-पानी रोकने वाली जैकेट।", "query": "winter clothes layers" },
+    { "text": "जूते ऐसे लाओ जो पानी न सोखें और जिनके तले में अच्छी पकड़ हो, क्योंकि जमी बर्फ़ पर बहुत फिसलन होती है।", "query": "boots walking snow" },
+    { "text": "ऊनी टोपी, दस्ताने और मोटे मोज़े दो-दो जोड़ी रखो — गीले हो जाएँ तो बदल सको।", "query": "gloves woolen hat" },
+    { "text": "बर्फ़ पर धूप बहुत तेज़ चमकती है, तो सनग्लासेस, सनस्क्रीन और लिप बाम भी साथ रखना।", "query": "sunny snow slope" },
+    { "text": "ठंड में फ़ोन की बैटरी जल्दी गिरती है, इसलिए पावर बैंक और ज़रूरी दवाइयाँ बैग में ज़रूर डालो।", "query": "pine forest snow" }
+  ],
+  "youtube": {
+    "title": "Manali snow trip packing list ❄️ Kya le jaayein? #Shorts",
+    "description": "Winter packing checklist for Manali in snow: layers, waterproof shoes, gloves, sunglasses, power bank and more. Save it before your trip!\n\n#manali #himachal #snow #packinglist #shorts",
+    "tags": ["manali", "manali snow", "manali packing list", "manali winter", "himachal", "what to wear in manali", "snow trip"]
+  },
+  "caption": "Snow trip pe Manali aa rahe ho? ❄️ Ye packing list save kar lo — layers, waterproof shoes, gloves, sunglasses aur power bank!\n\n#manali #himachalpradesh #manalidiaries #snowfall #packinglist #wintertravel #travelindia"
+}
