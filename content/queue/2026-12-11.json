@@ -1,0 +1,17 @@
+{
+  "topic": "Atal Tunnel open only for 4x4 after snow: plan for the weekend",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "छोटी गाड़ी लेकर अटल टनल जा रहे हो? रुको, पहले ये सुन लो!", "query": "snowy mountain road" },
+    { "text": "दस दिसंबर की रात की बर्फ़ के बाद अटल टनल के साउथ पोर्टल तक सिर्फ़ फ़ोर-बाय-फ़ोर गाड़ियों को जाने दिया जा रहा है।", "query": "car driving snow" },
+    { "text": "मौसम विभाग के हिसाब से बारह दिसंबर तक बारिश और बर्फ़ रहेगी, और तेरह से मौसम सुधरने की उम्मीद है।", "query": "snowfall pine forest" },
+    { "text": "तो वीकेंड का प्लान थोड़ा लचीला रखो, और निकलने से पहले हर सुबह पुलिस का रोड अपडेट ज़रूर देखो।", "query": "mountain valley morning" },
+    { "text": "मनाली में रुककर अगले दिन का इंतज़ार करना हो, तो हमारा होटल आउटहिल्स मनाली है — लिंक बायो में।", "query": "cozy mountain cabin snow" }
+  ],
+  "youtube": {
+    "title": "Atal Tunnel sirf 4x4 ke liye! Manali snow update ❄️ #Shorts",
+    "description": "After fresh snow on the night of 10 December, only four-wheel-drive vehicles are being allowed up to the Atal Tunnel South Portal. IMD Shimla expects rain and snow in Himachal till 12 December, with weather likely to improve from 13 December. Keep your weekend plan flexible and check the police road update every morning before you set out.\n\nStay in Manali: https://outhillsmanali.com/request.html\n\n#manali #ataltunnel #himachal #snowfall #shorts",
+    "tags": ["manali", "atal tunnel", "atal tunnel road status", "manali snowfall", "manali weather", "solang valley", "himachal snow", "manali trip"]
+  },
+  "caption": "Atal Tunnel jaane ka plan? 🚙❄️ Fresh snow ke baad South Portal tak abhi sirf 4x4 gaadiyan ja rahi hain. 12 Dec tak snow/rain, 13 se mausam sudharne ki umeed. Roz subah road update check karo!\n\n#manali #ataltunnel #himachalpradesh #manalisnowfall #snowfall #solangvalley #travelindia"
+}
