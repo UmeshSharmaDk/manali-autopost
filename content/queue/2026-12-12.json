@@ -1,0 +1,17 @@
+{
+  "topic": "Solang Valley after fresh snow: what to do and how to get there",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "सोलंग वैली अभी पूरी सफ़ेद है — जाने से पहले ये तीन बातें जान लो!", "query": "snow covered valley" },
+    { "text": "ताज़ा बर्फ़ के बाद सोलंग में मोटी बर्फ़ की चादर बिछी है, और लोग पहली बार बर्फ़ देखकर खुश हो रहे हैं।", "query": "people playing snow" },
+    { "text": "यहाँ ज़िपलाइन और जायंट स्विंग जैसे एडवेंचर हैं, और कपड़े किराए पर लेकर पारंपरिक ड्रेस में फ़ोटो भी खिंचवा सकते हो।", "query": "zipline mountains" },
+    { "text": "बर्फ़ की वजह से अटल टनल वाली सड़क पर बाइक नहीं जाने दी जा रही, इसलिए बाइक की जगह गाड़ी किराए पर लो।", "query": "snowy mountain road" },
+    { "text": "मौसम विभाग के हिसाब से तेरह दिसंबर से मौसम साफ़ होने की उम्मीद है, तो धूप वाले दिन सुबह जल्दी निकलो।", "query": "sunny snow mountains" }
+  ],
+  "youtube": {
+    "title": "Solang Valley mein fresh snow! Jaane se pehle dekho ❄️ #Shorts",
+    "description": "Solang Valley near Manali is covered in thick fresh snow. Try ziplining and the giant swing, or rent traditional outfits for photos. Motorcycles are not being allowed on the road towards Atal Tunnel after the snowfall, so hire a car instead. IMD Shimla expects clear weather from 13 December, so head out early on a sunny morning.\n\n#manali #solangvalley #himachal #snowfall #shorts",
+    "tags": ["manali", "solang valley", "solang valley snow", "manali snowfall", "manali trip", "himachal snow", "manali in december", "atal tunnel"]
+  },
+  "caption": "Solang Valley abhi poori white hai! ❄️ Zipline, giant swing aur traditional dress mein photos. Bike nahi, gaadi hire karo, aur 13 Dec se mausam saaf hone ki umeed hai. Save this for your trip!\n\n#manali #solangvalley #himachalpradesh #manalisnowfall #snowfall #travelindia #manalidiaries"
+}
