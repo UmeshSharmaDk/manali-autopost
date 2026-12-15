@@ -1,0 +1,17 @@
+{
+  "topic": "Driving to Manali this week: dense fog on the Bilaspur–Mandi stretch and snow chance 16–18 Dec",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "इस हफ़्ते गाड़ी से मनाली आ रहे हो? तो रास्ते का ये खतरा पहले जान लो!", "query": "foggy mountain road" },
+    { "text": "मौसम विभाग ने बिलासपुर, मंडी, हमीरपुर और ऊना में देर रात और सुबह घने कोहरे की चेतावनी दी है। यही रास्ता मनाली आता है।", "query": "dense fog highway" },
+    { "text": "इसलिए रात में या तड़के मत चलो। धूप निकलने के बाद निकलो, लो बीम और फ़ॉग लाइट जलाओ, और आगे वाली गाड़ी से दूरी रखो।", "query": "car headlights fog" },
+    { "text": "सोलह दिसंबर को ऊँचे पहाड़ों पर हल्की बारिश और बर्फ़ के आसार हैं, और सत्रह-अठारह को ऊँचाई पर और बर्फ़ गिर सकती है।", "query": "snowfall mountains" },
+    { "text": "ऊपर जाने से पहले पुलिस और प्रशासन का ताज़ा रोड अपडेट ज़रूर देख लेना। वीडियो सेव करो और ट्रिप वाले दोस्त को भेजो!", "query": "snowy mountain road" }
+  ],
+  "youtube": {
+    "title": "Manali drive alert: fog aur snow is hafte 🌫️❄️ #Shorts",
+    "description": "Driving to Manali this week? IMD warned of dense fog in Bilaspur, Mandi, Hamirpur and Una (late night and morning), and light rain/snow is likely in the middle and higher hills on 16 Dec, with more snow possible at high altitudes on 17-18 Dec. Drive after sunrise, use low beam and fog lights, and check the latest official road update before going higher.\n\n#manali #himachal #manalitrip #fog #snowfall #shorts",
+    "tags": ["manali", "manali road", "manali trip", "himachal weather", "manali snowfall", "chandigarh manali highway", "fog driving", "himachal"]
+  },
+  "caption": "Is hafte Manali drive kar rahe ho? 🌫️ Subah ka kohra aur 16-18 Dec ko pahadon par barf ke aasar — nikalne se pehle ye zaroor dekho. Save karo aur trip wale dost ko bhejo!\n\n#manali #himachalpradesh #manalidiaries #roadtrip #snowfall #himachalweather #travelindia"
+}
