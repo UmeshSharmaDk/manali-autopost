@@ -1,0 +1,17 @@
+{
+  "topic": "Christmas snow chance in Manali: IMD forecast for 20–25 Dec",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "क्रिसमस पर मनाली में बर्फ़ गिरेगी? मौसम विभाग ने अच्छी ख़बर दी है!", "query": "snowfall mountains winter" },
+    { "text": "17 और 18 दिसंबर को मौसम ज़्यादातर साफ़ रहेगा, यानी धूप में घूमने का बढ़िया मौका।", "query": "sunny snow peaks" },
+    { "text": "20 से 23 दिसंबर तक लाहौल-स्पीति, किन्नौर, चंबा और ऊपरी कुल्लू में बर्फ़ के आसार हैं।", "query": "snowy valley himalaya" },
+    { "text": "और 24-25 दिसंबर को सिस्टम सबसे तेज़ रहेगा — ऊँचे इलाकों में भारी बर्फ़बारी हो सकती है।", "query": "heavy snow forest" },
+    { "text": "ऊपर रातें माइनस 10 से माइनस 15 डिग्री तक जा रही हैं, तो पूरे गर्म कपड़े लाना और निकलने से पहले रोड अपडेट ज़रूर देखना।", "query": "frozen mountain road" }
+  ],
+  "youtube": {
+    "title": "Christmas par Manali mein snow? ❄️ IMD forecast #Shorts",
+    "description": "IMD forecast for Himachal: mostly clear on 17-18 Dec, snow in Lahaul-Spiti, Kinnaur, Chamba and upper Kullu from 20-23 Dec, and heavy snow likely in higher reaches on 24-25 Dec. Nights up high are dropping to -10°C to -15°C, so pack warm and check road updates before you travel.\n\n#manali #himachal #snowfall #christmas #shorts",
+    "tags": ["manali", "manali snowfall", "manali christmas", "himachal weather", "lahaul spiti", "manali snow forecast", "white christmas india"]
+  },
+  "caption": "Christmas par Manali mein snow milegi? ❄️ 20-23 Dec higher areas mein snow, 24-25 Dec ko heavy snowfall ke chances. Save this before you plan!\n\n#manali #himachalpradesh #manalisnow #snowfall #christmas2026 #lahaulspiti #travelindia"
+}
