@@ -1,0 +1,18 @@
+{
+  "topic": "Siddu: the Himachali winter dish to try in Manali",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "मनाली आकर सिर्फ़ नूडल्स और मोमोज़ खाए? तो आपने यहाँ का असली स्वाद मिस कर दिया!", "query": "snow mountains village" },
+    { "text": "हिमाचल की सर्दियों की जान है सिड्डू — गेहूँ के आटे की भाप में पकी रोटी।", "query": "steamed bread cooking" },
+    { "text": "अंदर अखरोट, खसखस या दाल की भराई होती है, और कहीं-कहीं मीठा सिड्डू भी मिलता है।", "query": "walnuts kitchen food" },
+    { "text": "ऊपर से देसी घी डालो, साथ में हरी चटनी, और गरम-गरम खाओ।", "query": "ghee hot food" },
+    { "text": "बर्फ़ वाली ठंड में गरम सिड्डू से बढ़िया कुछ नहीं। मॉल रोड और ओल्ड मनाली के ढाबों में ज़रूर पूछना।", "query": "mountain cafe winter" },
+    { "text": "वीडियो सेव कर लो और अगली मनाली ट्रिप पर सिड्डू ट्राई करना मत भूलना!", "query": "pine forest snow" }
+  ],
+  "youtube": {
+    "title": "Manali aaye ho to Siddu zaroor khana! 🥟 #Shorts",
+    "description": "Siddu is Himachal's favourite winter dish: steamed wheat bread stuffed with walnut, poppy seed or dal filling, served hot with ghee and green chutney. Ask for it at dhabas on Mall Road and in Old Manali.\n\n#manali #himachal #siddu #himachalifood #shorts",
+    "tags": ["manali", "siddu", "himachali food", "manali food", "old manali", "himachal pradesh", "manali winter", "manali trip"]
+  },
+  "caption": "Manali mein sirf momos? 😄 Is baar Siddu try karo, ghee aur chutney ke saath! Save this for your trip 🥟❄️\n\n#manali #himachalpradesh #siddu #himachalifood #oldmanali #manalidiaries #foodietravel"
+}
