@@ -1,0 +1,17 @@
+{
+  "topic": "Cold wave orange alert in Lahaul-Spiti and next snow spell from 22 Dec night",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "अटल टनल पार करके सिस्सू या केलांग जाने का प्लान है? पहले ये सुन लो!", "query": "frozen mountain valley" },
+    { "text": "लाहौल-स्पीति में भीषण ठंड का ऑरेंज अलर्ट है। केलांग माइनस साढ़े आठ और ताबो माइनस साढ़े ग्यारह डिग्री तक गिर चुका है।", "query": "snow covered village" },
+    { "text": "मनाली में भी रात का पारा करीब तीन डिग्री है, तो थर्मल, दस्ताने और टोपी साथ रखो।", "query": "winter clothes snow" },
+    { "text": "और मौसम विभाग के मुताबिक़ बाईस दिसंबर की रात से नया पश्चिमी विक्षोभ आ रहा है, ऊँचे इलाकों में फिर बर्फ़ गिर सकती है।", "query": "heavy snowfall mountains" },
+    { "text": "इसलिए निकलने से पहले रोड स्टेटस ज़रूर चेक करो, और दोपहर तक वापस मनाली लौट आओ।", "query": "snowy mountain road" }
+  ],
+  "youtube": {
+    "title": "Lahaul mein -11°C! Sissu jaane se pehle ye dekho ❄️ #Shorts",
+    "description": "Orange alert for extreme cold wave in Lahaul-Spiti. Keylong around -8.5°C, Tabo -11.5°C, Manali night temperature near 3°C. IMD expects a fresh western disturbance from the night of 22 Dec with snow in the higher hills. Check road status before going to Atal Tunnel, Sissu or Keylong.\n\n#manali #lahaul #ataltunnel #himachal #shorts",
+    "tags": ["manali", "lahaul spiti", "atal tunnel", "sissu", "keylong", "manali weather", "himachal snowfall", "cold wave"]
+  },
+  "caption": "Lahaul mein -11°C tak thand! 🥶 Sissu/Keylong ja rahe ho to warm kapde aur road status check karke hi niklo. 22 Dec raat se phir snow ka chance ❄️\n\n#manali #lahaulspiti #ataltunnel #sissu #himachalpradesh #snowfall #travelindia"
+}
