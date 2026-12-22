@@ -1,0 +1,17 @@
+{
+  "topic": "Christmas week in Manali: extra police, traffic and parking plan, and rain-snow on 23-24 Dec",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "क्रिसमस पर मनाली, कसोल या जीभी आ रहे हो? गाड़ी निकालने से पहले ये सुन लो!", "query": "mountain road traffic" },
+    { "text": "कुल्लू पुलिस ने तीन पुलिस रिज़र्व और एक सौ चालीस होम गार्ड तैनात किए हैं, और ट्रैफ़िक-पार्किंग का अलग प्लान लागू किया है।", "query": "busy hill town" },
+    { "text": "तो गाड़ी सड़क किनारे मत लगाओ, सिर्फ़ तय पार्किंग में खड़ी करो, वरना जाम भी लगेगा और चालान भी कट सकता है।", "query": "parking lot cars" },
+    { "text": "मौसम विभाग के मुताबिक़ तेईस दिसंबर से कुल्लू के ऊँचे इलाकों में नया पश्चिमी विक्षोभ है, चौबीस को बारिश और ऊपर बर्फ़ की संभावना है।", "query": "snowfall pine forest" },
+    { "text": "इसलिए सोलंग या अटल टनल सुबह जल्दी निकलो, और रोड स्टेटस देखकर ही आगे बढ़ो। मनाली में मिलते हैं!", "query": "snowy mountain road" }
+  ],
+  "youtube": {
+    "title": "Christmas pe Manali ja rahe ho? Pehle ye dekho 🚓❄️ #Shorts",
+    "description": "Kullu police have deployed three police reserves and 140 Home Guards across Kullu, Manali, Kasol and Jibhi for Christmas, New Year and the Manali Winter Carnival, with traffic and parking plans in place. IMD expects an active western disturbance in the high and mid hills of Kullu from 23 Dec, with rain on 24 Dec and snow in the higher reaches. Park only in designated parking, start early for Solang and Atal Tunnel, and check road status before you go.\n\n#manali #christmas #kullu #himachal #shorts",
+    "tags": ["manali", "manali christmas", "manali traffic", "kasol", "jibhi", "manali weather", "himachal snowfall", "solang valley", "atal tunnel"]
+  },
+  "caption": "Christmas pe Manali/Kasol/Jibhi aa rahe ho? 🚓 Extra police aur naya traffic-parking plan laagu hai — gaadi sirf parking mein lagao. 23-24 Dec ko upar snow ka chance ❄️ Subah jaldi niklo!\n\n#manali #kasol #jibhi #himachalpradesh #christmas2026 #manalitraffic #travelindia"
+}
