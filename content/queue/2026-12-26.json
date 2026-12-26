@@ -1,0 +1,17 @@
+{
+  "topic": "White Christmas in Manali: fresh snow at Atal Tunnel and Solang, orange alert till 28 Dec",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "मनाली में क्रिसमस पर बर्फ़ गिर गई है! इस वीकेंड आ रहे हो तो ये ज़रूर सुन लो।", "query": "snowfall pine forest" },
+    { "text": "अटल टनल, सोलंग नाला और कोठी में ताज़ा बर्फ़ पड़ी है, और मनाली शहर में बारिश हुई।", "query": "fresh snow mountains" },
+    { "text": "मौसम विभाग ने अट्ठाईस दिसंबर तक भारी बर्फ़ और बारिश का ऑरेंज अलर्ट दिया है, ख़ासकर लाहौल में।", "query": "heavy snow storm" },
+    { "text": "लाहौल-स्पीति में डेढ़ सौ से ज़्यादा सड़कें बंद हैं, और ऊँचे इलाकों में हिमस्खलन का ख़तरा भी बताया गया है।", "query": "snow covered road" },
+    { "text": "इसलिए टनल के पार जाने की ज़िद मत करो, ट्रेकिंग टालो, और निकलने से पहले पुलिस का अपडेट ज़रूर देखो।", "query": "winter mountain village" }
+  ],
+  "youtube": {
+    "title": "Manali mein Christmas snowfall ❄️ Orange alert till 28 Dec #Shorts",
+    "description": "Fresh snow at Atal Tunnel, Solang Nala and Kothi on Christmas. IMD orange alert for heavy snow and rain in Himachal till 28 December, 150+ roads closed in Lahaul-Spiti and an avalanche warning in high areas. Check the latest road and police updates before you travel.\n\n#manali #himachal #snowfall #ataltunnel #shorts",
+    "tags": ["manali", "manali snowfall", "christmas snowfall", "atal tunnel", "solang valley", "himachal weather", "orange alert", "lahaul spiti"]
+  },
+  "caption": "Manali got a white Christmas ❄️ Fresh snow at Atal Tunnel & Solang, orange alert till 28 Dec. Avoid going beyond the tunnel and check road updates before you leave!\n\n#manali #himachalpradesh #snowfall #ataltunnel #solangvalley #manalidiaries #travelindia"
+}
