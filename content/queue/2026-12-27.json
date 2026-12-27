@@ -1,0 +1,17 @@
+{
+  "topic": "New Year week weather for a Manali trip: dense fog on the plains, sharp cold and a fresh western disturbance from 31 Dec",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "न्यू ईयर पर मनाली आ रहे हो? तो रास्ते और मौसम का ये हाल पहले जान लो।", "query": "winter mountain road" },
+    { "text": "मौसम विभाग के मुताबिक पंजाब और हरियाणा में दो जनवरी तक घना कोहरा रहेगा, इसलिए रात में ड्राइव मत करना।", "query": "dense fog highway" },
+    { "text": "हिमाचल में अगले कुछ दिनों में तापमान तीन से आठ डिग्री और गिर सकता है, और तीस-इकत्तीस को मंडी, बिलासपुर की तरफ़ शीतलहर और कोहरा रहेगा।", "query": "frosty winter morning" },
+    { "text": "इकत्तीस दिसंबर से एक नया पश्चिमी विक्षोभ आ रहा है, यानी नए साल पर मौसम फिर बदल सकता है।", "query": "snow clouds mountains" },
+    { "text": "तो भारी ऊनी कपड़े रखो, दिन में सफ़र करो, और निकलने से पहले सड़कों का ताज़ा अपडेट ज़रूर देखो।", "query": "snowy pine forest" }
+  ],
+  "youtube": {
+    "title": "New Year par Manali trip? Fog, thand aur mausam update 🌫️ #Shorts",
+    "description": "Planning a New Year trip to Manali? IMD forecasts dense fog in Punjab and Haryana till 2 January, temperatures in Himachal falling by 3-8°C over the next few days, cold wave and dense fog around Mandi and Bilaspur on 30-31 December, and a fresh western disturbance from 31 December. Drive by day, pack heavy woollens and check road updates before you leave.\n\n#manali #himachal #newyear #weather #shorts",
+    "tags": ["manali", "manali weather", "manali new year", "himachal weather", "manali trip", "fog alert", "cold wave", "western disturbance"]
+  },
+  "caption": "New Year in Manali? 🌫️❄️ Dense fog on the plains till 2 Jan, sharp cold in Himachal and a fresh western disturbance from 31 Dec. Drive by day and check road updates before you go!\n\n#manali #himachalpradesh #newyear2027 #manalidiaries #winterinmanali #roadtrip #travelindia"
+}
