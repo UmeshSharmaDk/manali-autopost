@@ -1,0 +1,17 @@
+{
+  "topic": "Manali traffic rules till 22 Jan: one-way routes and no 17+ seater vehicles to Hidimba, Old Manali and Vashisht",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "टेम्पो ट्रैवलर या बड़ी गाड़ी में मनाली आ रहे हो? तो हिडिम्बा और ओल्ड मनाली जाने से पहले ये नियम सुन लो!", "query": "mountain town traffic" },
+    { "text": "बाईस जनवरी तक सत्रह से ज़्यादा सीट वाली गाड़ियाँ हिडिम्बा और ओल्ड मनाली की तरफ़ नहीं जा पाएँगी।", "query": "minibus mountain road" },
+    { "text": "वशिष्ठ चौक से वशिष्ठ वाली तंग सड़क पर भी बड़ी गाड़ियों पर यही रोक है।", "query": "narrow village road" },
+    { "text": "न्यू ब्रिज से हिडिम्बा और ओल्ड मनाली का रास्ता अब वन-वे है, और ओल्ड मनाली से लौटने वाली गाड़ियाँ नए बायपास से निकलेंगी।", "query": "pine forest road" },
+    { "text": "तो बड़ी गाड़ी तय पार्किंग में छोड़ो, आगे लोकल टैक्सी या पैदल जाओ, और पुलिस के साइन बोर्ड देखकर ही चलो। वीडियो अपने ग्रुप में शेयर कर दो!", "query": "walking mountain village" }
+  ],
+  "youtube": {
+    "title": "Tempo Traveller se Manali? Ye naye rules jaan lo 🚐 #Shorts",
+    "description": "New Manali traffic rules from 24 December 2026 to 22 January 2027: vehicles with more than 17 seats are barred towards Hidimba and Old Manali and on the narrow Vashisht Chowk to Vashisht stretch. New Bridge to Hidimba and Old Manali is one-way, vehicles leaving Old Manali must take the new bypass, and Ibex Chowk to Rambagh Chowk is one-way. Emergency vehicles are exempt. Park big vehicles in designated parking and follow police signs.\n\n#manali #manalitraffic #oldmanali #himachal #shorts",
+    "tags": ["manali", "manali traffic", "manali traffic rules", "tempo traveller manali", "old manali", "hidimba temple", "vashisht", "manali new year", "himachal"]
+  },
+  "caption": "Tempo Traveller ya bus se Manali aa rahe ho? 🚐 22 Jan tak 17+ seater gaadiyan Hidimba, Old Manali aur Vashisht ki taraf nahi ja sakti. New Bridge se Old Manali one-way hai, aur wapsi naye bypass se. Group mein share karo!\n\n#manali #oldmanali #manalitraffic #himachalpradesh #manalidiaries #newyear2027 #travelindia"
+}
