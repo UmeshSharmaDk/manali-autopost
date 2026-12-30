@@ -1,0 +1,17 @@
+{
+  "topic": "New Year's Eve in Manali: no fresh snow forecast for 31 Dec, but 1.5-2 ft old snow at Atal Tunnel north portal and Sissu",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "31 दिसंबर को मनाली में नई बर्फ़ गिरेगी? सीधा जवाब — मौसम विभाग के हिसाब से नहीं।", "query": "snow mountains sunset" },
+    { "text": "लेकिन टेंशन मत लो, अटल टनल के नॉर्थ पोर्टल और सिस्सू में अभी डेढ़ से दो फ़ुट बर्फ़ जमी है।", "query": "deep snow valley" },
+    { "text": "ध्यान रखो, सोलंग नाला से आगे सिर्फ़ फ़ोर बाय फ़ोर गाड़ियाँ जा रही हैं, और वो भी सुबह नौ से शाम चार बजे तक।", "query": "snowy mountain road" },
+    { "text": "लाहौल-स्पीति की हल्की बर्फ़ के चक्कर में बंद सड़कों पर मत निकलना, और नीचे मंडी-बिलासपुर में धुंध है, फ़ॉग लाइट ऑन रखो।", "query": "foggy highway night" },
+    { "text": "जाम या कोई भी मुसीबत हो तो एक सौ बारह पर कॉल करो। नया साल मज़े से, पर सेफ़ली मनाओ!", "query": "fireworks night sky" }
+  ],
+  "youtube": {
+    "title": "31 Dec ko Manali mein snow milegi? ❄️ New Year update #Shorts",
+    "description": "New Year's Eve 2027 in Manali: the weather office expects no fresh snow in Manali on 31 December, with light snow possible only in the high areas of Lahaul-Spiti and Kinnaur. Old snow of 1.5-2 feet is lying at the Atal Tunnel north portal and Sissu. Beyond Solang Nala only 4x4 vehicles are allowed, 9 am to 4 pm. Fog likely in Mandi, Bilaspur, Hamirpur, Una and Kangra. Emergency helpline: 112.\n\n#manali #newyear #ataltunnel #himachal #shorts",
+    "tags": ["manali", "manali new year", "manali snow", "atal tunnel", "sissu", "solang valley", "himachal weather", "new year 2027"]
+  },
+  "caption": "31 Dec ko Manali mein fresh snow nahi, par Atal Tunnel aur Sissu mein 1.5-2 ft barf abhi bhi hai ❄️ Solang Nala se aage sirf 4x4, 9 baje se 4 baje tak. Emergency? Dial 112.\n\n#manali #newyear2027 #ataltunnel #sissu #himachalpradesh #manalidiaries #snowfall"
+}
