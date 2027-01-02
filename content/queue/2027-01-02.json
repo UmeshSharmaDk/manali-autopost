@@ -1,0 +1,17 @@
+{
+  "topic": "162 roads closed in Himachal, NH-3 shut from Rohtang Pass to Darcha, and two more snow spells: 2-3 Jan and from 6 Jan",
+  "voice": "hi-IN-MadhurNeural",
+  "scenes": [
+    { "text": "अगले हफ़्ते मनाली से लाहौल या स्पीति जाने का प्लान है? तो पहले ये रोड अपडेट सुन लो!", "query": "snowy mountain road" },
+    { "text": "दो जनवरी सुबह तक हिमाचल में एक सौ बासठ सड़कें बंद थीं, इनमें से एक सौ चौबीस सिर्फ़ लाहौल-स्पीति में।", "query": "road covered snow" },
+    { "text": "नेशनल हाईवे तीन रोहतांग पास से दारचा तक बंद है, और लोसर से ग्रामफू वाला हाईवे भी बंद है।", "query": "mountain pass snow" },
+    { "text": "मौसम विभाग के हिसाब से दो-तीन जनवरी को ऊँचे इलाक़ों में बारिश-बर्फ़ होगी, और छह जनवरी से एक और वेस्टर्न डिस्टर्बेंस आएगा।", "query": "snowfall pine forest" },
+    { "text": "कुकुमसेरी में पारा माइनस तेरह डिग्री तक गिरा है। तो ऊपर जाने से पहले हर सुबह रोड स्टेटस देखो, और प्लान बदलने के लिए तैयार रहो।", "query": "frozen winter landscape" }
+  ],
+  "youtube": {
+    "title": "Manali se Lahaul-Spiti? Pehle ye road update dekho ❄️ #Shorts",
+    "description": "Himachal road update, 2 January 2027: as of 10 am, 162 roads were closed across the state, 124 of them in Lahaul-Spiti. NH-3 is closed from Rohtang Pass to Darcha and NH-505 between Losar and Gramphu. The weather office expects light to moderate rain and snow on 2-3 January in the higher reaches, and another western disturbance from 6 January. Kukumseri recorded minus 13.2°C. Check the road status every morning before heading up and keep your plans flexible.\n\n#manali #himachal #lahaulspiti #roadupdate #snowfall #shorts",
+    "tags": ["manali", "lahaul spiti", "rohtang pass", "himachal road status", "manali weather", "himachal snowfall", "spiti trip", "manali trip"]
+  },
+  "caption": "Manali se Lahaul-Spiti ja rahe ho? 🚗❄️ Himachal mein 162 roads band, NH-3 Rohtang se Darcha tak band. 2-3 Jan ko snow aur 6 Jan se naya western disturbance. Nikalne se pehle road status zaroor check karo!\n\n#manali #himachalpradesh #lahaulspiti #snowfall #roadupdate #spiti #travelindia"
+}
